@@ -12,6 +12,8 @@ export type Room = {
   policy: string;
 };
 
+export const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+
 export const rooms: Room[] = [
   { slug: "full-suites", name: "Full Suites", numbers: "Rooms 1 & 3", floor: "Ground level", view: "Oceanfront", beds: "Queen + twin; sofa bed", capacity: "Family-oriented; confirm maximum", kitchen: "Full kitchen", fireplace: "Yes", outdoor: "Private deck + lawn", policy: "Policies require confirmation" },
   { slug: "fireplace-suites", name: "Deluxe Fireplace Suites", numbers: "Rooms 4 & 6", floor: "Ground level", view: "Oceanfront", beds: "Queen; sofa bed", capacity: "Confirm with property", kitchen: "Kitchenette", fireplace: "Yes", outdoor: "Private deck + lawn", policy: "Pet eligibility requires confirmation" },
@@ -22,12 +24,12 @@ export const rooms: Room[] = [
 ];
 
 export const galleryImages = [
-  { src: "/images/reference-01.jpg", alt: "Pacific Ocean and beach viewed across the property lawn" },
-  { src: "/images/reference-02.jpg", alt: "Legacy reference view of the Pacific coastline" },
-  { src: "/images/reference-03.jpg", alt: "Legacy reference view from the property toward the shore" },
-  { src: "/images/reference-04.jpg", alt: "Cannon Beach shoreline with Crescent Rocks in the distance" },
-  { src: "/images/reference-05.jpg", alt: "Legacy exterior reference near an ocean-view room" },
-  { src: "/images/reference-06.jpg", alt: "Legacy exterior reference near an ocean-view balcony" },
-  { src: "/images/reference-07.jpg", alt: "Legacy room interior reference with bed and kitchenette" },
-  { src: "/images/reference-08.jpg", alt: "Legacy room interior reference with bed and sitting area" },
+  { src: `${basePath}/images/reference-01.jpg`, alt: "Pacific Ocean and beach viewed across the property lawn" },
+  { src: `${basePath}/images/reference-02.jpg`, alt: "Legacy reference view of the Pacific coastline" },
+  { src: `${basePath}/images/reference-03.jpg`, alt: "Legacy reference view from the property toward the shore" },
+  { src: `${basePath}/images/reference-04.jpg`, alt: "Cannon Beach shoreline with Crescent Rocks in the distance" },
+  { src: `${basePath}/images/reference-05.jpg`, alt: "Legacy exterior reference near an ocean-view room" },
+  { src: `${basePath}/images/reference-06.jpg`, alt: "Legacy exterior reference near an ocean-view balcony" },
+  { src: `${basePath}/images/reference-07.jpg`, alt: "Legacy room interior reference with bed and kitchenette" },
+  { src: `${basePath}/images/reference-08.jpg`, alt: "Legacy room interior reference with bed and sitting area" },
 ];

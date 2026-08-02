@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { ConceptNotice, PageIntro, RoomCard, SiteFooter, SiteHeader } from "./components";
-import { galleryImages, rooms } from "./data";
+import { basePath, galleryImages, rooms } from "./data";
 
 export default function Home() {
   return (
@@ -9,7 +9,7 @@ export default function Home() {
       <SiteHeader />
       <main>
         <section className="hero">
-          <img className="heroImage" src="/images/reference-01.jpg" alt="Pacific Ocean and beach viewed from the property grounds" />
+          <img className="heroImage" src={`${basePath}/images/reference-01.jpg`} alt="Pacific Ocean and beach viewed from the property grounds" />
           <div className="heroShade" />
           <div className="heroContent shell">
             <p className="eyebrow light">Family-run oceanfront lodging in Cannon Beach</p>
@@ -60,7 +60,7 @@ export default function Home() {
             <Link className="button buttonNavy" href="/location">Explore the location</Link>
           </div>
           <div className="locationImageWrap">
-            <img src="/images/reference-04.jpg" alt="Cannon Beach shoreline and Crescent Rocks viewed from the property area" />
+            <img src={`${basePath}/images/reference-04.jpg`} alt="Cannon Beach shoreline and Crescent Rocks viewed from the property area" />
             <span className="imageTag">Reference only</span>
           </div>
         </section>
