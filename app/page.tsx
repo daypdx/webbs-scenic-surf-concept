@@ -9,15 +9,15 @@ export default function Home() {
       <SiteHeader />
       <main>
         <section className="hero">
-          <img className="heroImage" src={`${basePath}/images/reference-01.jpg`} alt="Pacific Ocean and beach viewed from the property grounds" />
+          <img className="heroImage" src={`${basePath}/images/reference-01.jpg`} alt="Pacific Ocean and beach viewed from the property grounds" width={800} height={600} loading="eager" fetchPriority="high" decoding="async" />
           <div className="heroShade" />
           <div className="heroContent shell">
-            <p className="eyebrow light">Family-run oceanfront lodging in Cannon Beach</p>
-            <h1>Oceanfront stays, steps from downtown Cannon Beach.</h1>
-            <p className="heroCopy">A peaceful, personal place to settle in, take in the Pacific and make Cannon Beach feel like home.</p>
+            <p className="eyebrow light">Family-run in Cannon Beach since 1942</p>
+            <h1>Stay oceanfront. Walk to downtown Cannon Beach.</h1>
+            <p className="heroCopy">Pacific views, a quiet coastal setting, and third-generation family hospitality.</p>
             <div className="buttonRow">
-              <Link className="button buttonSand" href="/rooms">Explore Rooms <span aria-hidden="true">↗</span></Link>
-              <Link className="button buttonGhost" href="/location">View Location</Link>
+              <Link className="button buttonSand" href="/rooms">Compare Rooms <span aria-hidden="true">↗</span></Link>
+              <a className="button buttonGhost" href="tel:+15034362706">Call for Availability</a>
             </div>
             <p className="imageCredit">Reference image · private concept only</p>
           </div>
@@ -60,7 +60,7 @@ export default function Home() {
             <Link className="button buttonNavy" href="/location">Explore the location</Link>
           </div>
           <div className="locationImageWrap">
-            <img src={`${basePath}/images/reference-04.jpg`} alt="Cannon Beach shoreline and Crescent Rocks viewed from the property area" />
+            <img src={`${basePath}/images/reference-04.jpg`} alt="Cannon Beach shoreline and Crescent Rocks viewed from the property area" width={700} height={525} loading="lazy" decoding="async" />
             <span className="imageTag">Reference only</span>
           </div>
         </section>
@@ -71,7 +71,7 @@ export default function Home() {
             <div className="galleryStrip">
               {galleryImages.slice(0, 3).map((image, index) => (
                 <figure key={image.src} className={`galleryTile tile${index + 1}`}>
-                  <img src={image.src} alt={image.alt} />
+                  <img src={image.src} alt={image.alt} width={image.width} height={image.height} loading="lazy" decoding="async" />
                   <figcaption>Reference {String(index + 1).padStart(2, "0")} · private concept</figcaption>
                 </figure>
               ))}

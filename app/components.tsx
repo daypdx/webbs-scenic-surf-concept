@@ -14,10 +14,10 @@ export function SiteHeader() {
   return (
     <header className="siteHeader">
       <div className="shell navRow">
-        <Link className="brand" href="/" aria-label="Webb’s Scenic Surf home"><span>Webb’s</span><small>Scenic Surf · Cannon Beach</small></Link>
+        <Link className="brand" href="/"><span>Webb’s</span><small>Scenic Surf · Cannon Beach</small></Link>
         <nav className="desktopNav" aria-label="Primary navigation">{nav.map(([label, href]) => <Link key={href} href={href}>{label}</Link>)}</nav>
-        <Link className="availability" href="/contact#availability">Check availability <span>↗</span></Link>
-        <details className="mobileMenu"><summary aria-label="Open navigation">Menu</summary><nav>{nav.map(([label, href]) => <Link key={href} href={href}>{label}</Link>)}<a href="tel:+15034362706">Call</a><a href="mailto:webbsscenicsurf@gmail.com">Email</a></nav></details>
+        <a className="availability" href="tel:+15034362706">Call for availability <span>↗</span></a>
+        <details className="mobileMenu"><summary>Menu</summary><nav>{nav.map(([label, href]) => <Link key={href} href={href}>{label}</Link>)}<a href="tel:+15034362706">Call for availability</a><a href="mailto:webbsscenicsurf@gmail.com">Email</a></nav></details>
       </div>
     </header>
   );
