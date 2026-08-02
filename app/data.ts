@@ -24,12 +24,12 @@ export const rooms: Room[] = [
 ];
 
 export const galleryImages = [
-  { src: `${basePath}/images/reference-01.jpg`, alt: "Pacific Ocean and beach viewed across the property lawn" },
-  { src: `${basePath}/images/reference-02.jpg`, alt: "Legacy reference view of the Pacific coastline" },
-  { src: `${basePath}/images/reference-03.jpg`, alt: "Legacy reference view from the property toward the shore" },
-  { src: `${basePath}/images/reference-04.jpg`, alt: "Cannon Beach shoreline with Crescent Rocks in the distance" },
-  { src: `${basePath}/images/reference-05.jpg`, alt: "Legacy exterior reference near an ocean-view room" },
-  { src: `${basePath}/images/reference-06.jpg`, alt: "Legacy exterior reference near an ocean-view balcony" },
-  { src: `${basePath}/images/reference-07.jpg`, alt: "Legacy room interior reference with bed and kitchenette" },
-  { src: `${basePath}/images/reference-08.jpg`, alt: "Legacy room interior reference with bed and sitting area" },
+  { src: `${basePath}/images/reference-01.jpg`, alt: "Pacific Ocean and beach viewed across the property lawn", width: 800, height: 600 },
+  { src: `${basePath}/images/reference-02.jpg`, alt: "Legacy reference view of the Pacific coastline", width: 800, height: 600 },
+  { src: `${basePath}/images/reference-03.jpg`, alt: "Legacy reference view from the property toward the shore", width: 800, height: 596 },
+  { src: `${basePath}/images/reference-04.jpg`, alt: "Cannon Beach shoreline with Crescent Rocks in the distance", width: 700, height: 525 },
+  { src: `${basePath}/images/reference-05.jpg`, alt: "Legacy exterior reference near an ocean-view room", width: 700, height: 523 },
+  { src: `${basePath}/images/reference-06.jpg`, alt: "Legacy exterior reference near an ocean-view balcony", width: 700, height: 519 },
+  { src: `${basePath}/images/reference-07.jpg`, alt: "Legacy room interior reference with bed and kitchenette", width: 500, height: 377 },
+  { src: `${basePath}/images/reference-08.jpg`, alt: "Legacy room interior reference with bed and sitting area", width: 500, height: 372 },
 ];
