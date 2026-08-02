@@ -1,0 +1,12 @@
+import type { Metadata } from "next";
+import { InnerHero, PageFrame } from "../components";
+
+export const metadata: Metadata = { title: "Contact", description: "Call or email Webb’s Scenic Surf in Cannon Beach." };
+
+export default function ContactPage() {
+  return <PageFrame>
+    <InnerHero eyebrow="Contact Webb’s" title="A real person is the best place to start." text="Call or email the property for current room details, policies and booking guidance. This concept does not collect messages, accept reservations or process payments." />
+    <section className="section shell contactGrid"><div className="contactCards"><a href="tel:+15034362706"><span>Local</span><strong>(503) 436-2706</strong><small>Tap to call ↗</small></a><a href="tel:+18003749322"><span>Toll-free</span><strong>(800) 374-9322</strong><small>Tap to call ↗</small></a><a href="mailto:webbsscenicsurf@gmail.com"><span>Email</span><strong>webbsscenicsurf@gmail.com</strong><small>Open your email app ↗</small></a></div><div className="contactAddress"><p className="eyebrow">On the coast</p><h2>255 N Larch St</h2><p>Cannon Beach, OR 97110</p><hr /><p className="eyebrow">By mail</p><p>PO Box 67<br />Cannon Beach, OR 97110</p></div></section>
+    <section className="availabilitySection" id="availability"><div className="shell availabilityGrid"><div><p className="eyebrow light">Availability</p><h2>This is a demonstration—not a booking engine.</h2><p>The future live site can hand guests directly to the property’s confirmed reservation provider. For now, no availability is shown and no guest data is collected.</p></div><div className="demoBox"><span>Concept handoff</span><strong>Check dates & rooms</strong><button type="button" disabled>Booking link pending confirmation</button><small>Call the property for current availability.</small></div></div></section>
+  </PageFrame>;
+}
